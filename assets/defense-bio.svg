@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="100%" height="760">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080c"/>
+      <stop offset="50%" stop-color="#0a1217"/>
+      <stop offset="100%" stop-color="#060f0b"/>
+    </linearGradient>
+
+    <linearGradient id="scanLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff9d" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00ff9d" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00ff9d" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffb000" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ff6a00" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff9d" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00b8ff" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <pattern id="tacticalGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#13261e" stroke-width="0.8"/>
+    </pattern>
+
+    <pattern id="microGrid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M 10 0 L 0 0 0 10" fill="none" stroke="#0b1712" stroke-width="0.5"/>
+    </pattern>
+
+    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ff9d" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#00ff9d" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#00ff9d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Base Background -->
+  <rect width="1200" height="760" fill="url(#bgGrad)" rx="10"/>
+  <rect width="1200" height="760" fill="url(#microGrid)" rx="10"/>
+  <rect width="1200" height="760" fill="url(#tacticalGrid)" rx="10"/>
+
+  <!-- Vertical Sweeping Scanline across entire HUD -->
+  <rect x="0" y="0" width="1200" height="3" fill="url(#scanLineGrad)" opacity="0.55">
+    <animate attributeName="y" values="20;740;20" dur="9s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Outer HUD Frame & Animated Corner Brackets -->
+  <rect x="14" y="14" width="1172" height="732" fill="none" stroke="#1b3529" stroke-width="1.5" rx="6"/>
+  <path d="M 14 52 L 14 14 L 52 14" fill="none" stroke="#00ff9d" stroke-width="3">
+    <animate attributeName="stroke-opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 1148 14 L 1186 14 L 1186 52" fill="none" stroke="#00ff9d" stroke-width="3">
+    <animate attributeName="stroke-opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 14 708 L 14 746 L 52 746" fill="none" stroke="#00ff9d" stroke-width="3">
+    <animate attributeName="stroke-opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 1148 746 L 1186 746 L 1186 708" fill="none" stroke="#00ff9d" stroke-width="3">
+    <animate attributeName="stroke-opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Top Telemetry Bar -->
+  <rect x="28" y="26" width="1144" height="30" fill="#0a1510" stroke="#1b3529" stroke-width="1" rx="2"/>
+  <circle cx="46" cy="41" r="4.5" fill="#00ff9d">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="62" y="45" fill="#00ff9d" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.5">SYS.ONLINE // C2-NODE: ARCH-LINUX</text>
+  <text x="430" y="45" fill="#7da18d" font-family="monospace" font-size="12" letter-spacing="1.2">SECTOR: DEFENSE TECH &amp; SIMULATION</text>
+  <text x="895" y="45" fill="#ffb000" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.5">CLEARANCE: ACTIVE_DEV [10+ YRS]</text>
+
+  <!-- HERO SECTION: Callsign & Identity -->
+  <text x="48" y="96" fill="#ffb000" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="3">// OPERATOR_DOSSIER :: CALLSIGN_MAB</text>
+  <text x="46" y="148" fill="#eaf5f0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="2">MUJTABA AJAZ BHAT</text>
+  <rect x="48" y="162" width="560" height="2" fill="url(#scanLineGrad)"/>
+  <text x="48" y="192" fill="#00ff9d" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="1">SOFTWARE ENGINEERING UNDERGRAD  |  DEFENSE TECH  |  BIOTECH</text>
+  <text x="48" y="218" fill="#8fa89b" font-family="monospace" font-size="13">"Coding since 5th grade (10 years and counting) — Done before you knew it."</text>
+
+  <!-- RIGHT PANEL: Animated Tactical Radar -->
+  <g transform="translate(990, 175)">
+    <circle cx="0" cy="0" r="102" fill="url(#radarGlow)" stroke="#1b3c2d" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="74" fill="none" stroke="#1b3c2d" stroke-width="1" stroke-dasharray="5 5">
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#26543f" stroke-width="1"/>
+    <circle cx="0" cy="0" r="14" fill="none" stroke="#00ff9d" stroke-width="1.4"/>
+    <line x1="-110" y1="0" x2="110" y2="0" stroke="#1b3c2d" stroke-width="1"/>
+    <line x1="0" y1="-110" x2="0" y2="110" stroke="#1b3c2d" stroke-width="1"/>
+
+    <!-- Rotating Radar Sweep -->
+    <g>
+      <path d="M 0 0 L 0 -102 A 102 102 0 0 1 72 -72 Z" fill="#00ff9d" fill-opacity="0.16"/>
+      <line x1="0" y1="0" x2="0" y2="-102" stroke="#00ff9d" stroke-width="2" stroke-opacity="0.9"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="4.5s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Target Blips -->
+    <circle cx="40" cy="-44" r="3.5" fill="#ffb000">
+      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.5;4.5;2.5" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-54" cy="30" r="3" fill="#00ff9d">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="24" cy="58" r="2.5" fill="#00b8ff">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="0" y="124" fill="#00ff9d" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle" letter-spacing="1.5">IONOCRAFT.SIM // LOCKED</text>
+  </g>
+
+  <!-- PANEL 01: OPERATIONAL BRIEF (Left) -->
+  <g transform="translate(36, 250)">
+    <rect x="0" y="0" width="690" height="215" fill="#08110d" fill-opacity="0.88" stroke="#1e3d2f" stroke-width="1.2" rx="4"/>
+    <rect x="0" y="0" width="690" height="28" fill="#0d1c15" stroke="#1e3d2f" stroke-width="1" rx="4"/>
+    <text x="16" y="19" fill="#00ff9d" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.5">// 01. OPERATIONAL BRIEF</text>
+    <circle cx="670" cy="14" r="3.5" fill="#ffb000">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="18" y="54" fill="#c9d1d9" font-family="Segoe UI, Roboto, sans-serif" font-size="13.5">Engineering undergraduate at <tspan fill="#ffffff" font-weight="bold">Lords Institute of Engineering &amp; Technology</tspan>.</text>
+    <text x="18" y="76" fill="#c9d1d9" font-family="Segoe UI, Roboto, sans-serif" font-size="13.5">Focused on high-reliability software, hardware limits &amp; <tspan fill="#00ff9d" font-weight="bold">defense technology</tspan>.</text>
+
+    <!-- Mission Bullet Telemetry -->
+    <text x="18" y="112" fill="#ffb000" font-family="monospace" font-size="12.5" font-weight="bold">&gt; [AERIAL_SYS]</text>
+    <text x="145" y="112" fill="#d5e2dc" font-family="monospace" font-size="12.5">Ionized drone (ionocraft) simulations &amp; inverse kinematics</text>
+
+    <text x="18" y="138" fill="#ffb000" font-family="monospace" font-size="12.5" font-weight="bold">&gt; [LOW_LEVEL]</text>
+    <text x="145" y="138" fill="#d5e2dc" font-family="monospace" font-size="12.5">Memory management, C preprocessor directives &amp; bare-metal logic</text>
+
+    <text x="18" y="164" fill="#ffb000" font-family="monospace" font-size="12.5" font-weight="bold">&gt; [C2_DESKTOP]</text>
+    <text x="145" y="164" fill="#d5e2dc" font-family="monospace" font-size="12.5">Arch Linux, KDE Plasma, brutalist / retro-futurist UI</text>
+
+    <text x="18" y="190" fill="#ff5555" font-family="monospace" font-size="12.5" font-weight="bold">&gt; [DESIGNATION]</text>
+    <text x="145" y="190" fill="#ff8888" font-family="monospace" font-size="12.5">Full-time unpaid mazdoor // B.E. Software Engineering</text>
+  </g>
+
+  <!-- PANEL 02: LIVE TELEMETRY FEED (Right Middle) -->
+  <g transform="translate(746, 320)">
+    <rect x="0" y="0" width="420" height="145" fill="#08110d" fill-opacity="0.88" stroke="#1e3d2f" stroke-width="1.2" rx="4"/>
+    <rect x="0" y="0" width="420" height="28" fill="#0d1c15" stroke="#1e3d2f" stroke-width="1" rx="4"/>
+    <text x="16" y="19" fill="#ffb000" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.5">// 02. SYSTEM TELEMETRY</text>
+
+    <text x="16" y="54" fill="#7da18d" font-family="monospace" font-size="11.5">KERNEL  :: ARCH-LINUX x86_64</text>
+    <text x="16" y="76" fill="#7da18d" font-family="monospace" font-size="11.5">SHELL   :: KDE PLASMA / TACTICAL</text>
+    <text x="16" y="98" fill="#7da18d" font-family="monospace" font-size="11.5">SIM_ENG :: IONOCRAFT + IK SOLVER</text>
+
+    <!-- Animated Signal Bars -->
+    <text x="16" y="126" fill="#00ff9d" font-family="monospace" font-size="11.5" font-weight="bold">UPLINK</text>
+    <rect x="78" y="114" width="10" height="14" fill="#00ff9d">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="94" y="114" width="10" height="14" fill="#00ff9d">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="110" y="114" width="10" height="14" fill="#00ff9d">
+      <animate attributeName="opacity" values="1;0.4;1" dur="1.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="126" y="114" width="10" height="14" fill="#ffb000">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.7s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="142" y="114" width="10" height="14" fill="#ffb000">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="170" y="126" fill="#00ff9d" font-family="monospace" font-size="11.5">NOMINAL [99.8%]</text>
+  </g>
+
+  <!-- PANEL 03: ARSENAL & SYSTEMS (Bottom Full Width) -->
+  <g transform="translate(36, 485)">
+    <rect x="0" y="0" width="1130" height="235" fill="#08110d" fill-opacity="0.88" stroke="#1e3d2f" stroke-width="1.2" rx="4"/>
+    <rect x="0" y="0" width="1130" height="28" fill="#0d1c15" stroke="#1e3d2f" stroke-width="1" rx="4"/>
+    <text x="16" y="19" fill="#00ff9d" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.5">// 03. ARSENAL &amp; WEAPONIZED STACK</text>
+    <text x="920" y="19" fill="#6b8f7a" font-family="monospace" font-size="11">STATUS: COMBAT_READY</text>
+
+    <!-- Left Column Bars -->
+    <text x="24" y="62" fill="#e6f1ec" font-family="monospace" font-size="13" font-weight="bold">CORE_LANGUAGES</text>
+    <text x="24" y="82" fill="#8fa89b" font-family="monospace" font-size="11.5">Python  //  C  //  C Preprocessor  //  Memory Management</text>
+    <rect x="24" y="92" width="500" height="10" fill="#10221a" rx="2"/>
+    <rect x="24" y="92" width="465" height="10" fill="url(#emeraldGrad)" rx="2">
+      <animate attributeName="width" values="0;465" dur="1.6s" fill="freeze"/>
+    </rect>
+
+    <text x="24" y="136" fill="#e6f1ec" font-family="monospace" font-size="13" font-weight="bold">SIMULATION &amp; AI</text>
+    <text x="24" y="156" fill="#8fa89b" font-family="monospace" font-size="11.5">Machine Learning  //  Data Science  //  Biopython  //  Inverse Kinematics</text>
+    <rect x="24" y="166" width="500" height="10" fill="#10221a" rx="2"/>
+    <rect x="24" y="166" width="430" height="10" fill="url(#amberGrad)" rx="2">
+      <animate attributeName="width" values="0;430" dur="1.9s" fill="freeze"/>
+    </rect>
+
+    <!-- Right Column Bars -->
+    <text x="590" y="62" fill="#e6f1ec" font-family="monospace" font-size="13" font-weight="bold">FIELD_ENVIRONMENT</text>
+    <text x="590" y="82" fill="#8fa89b" font-family="monospace" font-size="11.5">Arch Linux  //  KDE Plasma  //  Git  //  LaTeX</text>
+    <rect x="590" y="92" width="500" height="10" fill="#10221a" rx="2"/>
+    <rect x="590" y="92" width="475" height="10" fill="url(#emeraldGrad)" rx="2">
+      <animate attributeName="width" values="0;475" dur="1.7s" fill="freeze"/>
+    </rect>
+
+    <text x="590" y="136" fill="#e6f1ec" font-family="monospace" font-size="13" font-weight="bold">WEB &amp; TACTICAL UI</text>
+    <text x="590" y="156" fill="#8fa89b" font-family="monospace" font-size="11.5">Web Development  //  Brutalist &amp; Retro-Futurist Design</text>
+    <rect x="590" y="166" width="500" height="10" fill="#10221a" rx="2"/>
+    <rect x="590" y="166" width="410" height="10" fill="url(#amberGrad)" rx="2">
+      <animate attributeName="width" values="0;410" dur="2.1s" fill="freeze"/>
+    </rect>
+
+    <!-- Bottom Status Ticker -->
+    <text x="24" y="212" fill="#00ff9d" font-family="monospace" font-size="11.5">
+      &gt;&gt; MISSION_LOG: PUSHING HARDWARE TO ITS LIMITS // AERIAL_SYSTEMS // BIO_COMPUTING
+      <animate attributeName="opacity" values="1;0.45;1" dur="3s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
