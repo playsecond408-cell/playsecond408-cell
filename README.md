@@ -1,29 +1,56 @@
-# ⚡ Mujtaba Ajaz Bhat
+<div align="center">
+  <img src="./assets/tactical-banner.svg" alt="Mujtaba Ajaz Bhat - Defense Tech & Simulation" width="100%" />
+</div>
 
-
-**Software Engineering Undergrad | Defense Tech & Simulation Enthusiast|Biotech**
-> *Coding since 5th grade (10 years and counting)*
-
-I'm an engineering student currently studying at the **Lords Institute of Engineering and Technology**. I have a strong foundation in building software and a deep interest in the defense technology sector, particularly in aerial systems, simulations, and pushing hardware to its limits.
-##done before you knew it
-
-
-# **full time unpaid mazdoor**
-
-### 🔭 Current Focus
-- 🎓 **Studying:** B.E.
-- 🚁 **Exploring:** Defense tech applications, ionized drone (ionocraft) simulations, and inverse kinematics.
-- 🐧 **Tinkering:** Arch Linux, KDE Plasma customization, and brutalist/retro-futurist design aesthetics.
-
-### 💻 Tech Stack & Arsenal
-- **Core Languages:** Python, C
-- **Development:** Web Development, Machine Learning, Data Science,Biopython
-- **Tools & Environments:** Arch Linux, Git, LaTeX
-- **Low-Level:** Memory management, C Preprocessor directives
-
-### 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=playsecond408-cell&show_icons=true&theme=tokyonight)
 <br/>
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=playsecond408-cell&layout=compact&theme=tokyonight)
 
+<div align="center">
+  <img src="https://img.shields.io/badge/EXPERIENCE-10%2B%20YEARS%20CODING-00ff9d?style=flat-square&labelColor=0b1318" alt="10+ Years Coding" />
+  <img src="https://img.shields.io/badge/DOMAIN-DEFENSE%20TECH%20%26%20SIM-ffb000?style=flat-square&labelColor=0b1318" alt="Defense Tech" />
+  <img src="https://img.shields.io/badge/OS-ARCH%20LINUX%20%2F%20KDE-00ff9d?style=flat-square&labelColor=0b1318" alt="Arch Linux" />
+  <img src="https://img.shields.io/badge/STATUS-FULL%20TIME%20UNPAID%20MAZDOOR-ff4d4d?style=flat-square&labelColor=0b1318" alt="Status" />
+</div>
+
+---
+
+### `// 01. OPERATIONAL BRIEF`
+
+> *"Coding since 5th grade — 10 years and counting. Done before you knew it."*
+
+Engineering undergraduate at **Lords Institute of Engineering and Technology**, focused on building high-reliability software, pushing hardware to its limits, and engineering systems for the **defense technology sector** — with a particular focus on **aerial systems**, **ionized drone (ionocraft) simulations**, and **inverse kinematics**.
+
+```text
++-------------------------------------------------------------------------+
+|  MISSION_PROFILE :: ACTIVE_RESEARCH                                     |
++-------------------------------------------------------------------------+
+|  > [DEGREE]   B.E. Software Engineering                                 |
+|  > [AERIAL]   Ionized Drone (Ionocraft) Simulations & Inverse Kinematics|
+|  > [SYSTEMS]  Low-level Memory Management & C Preprocessor Directives   |
+|  > [DESKTOP]  Arch Linux, KDE Plasma, Brutalist / Retro-Futurist UI     |
++-------------------------------------------------------------------------+
+```
+
+---
+
+### `// 02. ARSENAL & SYSTEMS`
+
+| Subsystem | Technologies & Capabilities |
+| :--- | :--- |
+| **Core Languages** | `Python` `C` |
+| **Simulation & AI** | `Machine Learning` `Data Science` `Biopython` `Inverse Kinematics` |
+| **Web & Interfaces** | `Web Development` `Brutalist / Retro-Futurist Design` |
+| **Low-Level & Hardware** | `Memory Management` `C Preprocessor Directives` |
+| **Field Environment** | `Arch Linux` `KDE Plasma` `Git` `LaTeX` |
+
+---
+
+### `// 03. TELEMETRY & COMBAT RECORD`
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=playsecond408-cell&show_icons=true&bg_color=070b0f&title_color=00ff9d&icon_color=ffb000&text_color=c9d1d9&border_color=1f3a2e&hide_border=false" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=playsecond408-cell&layout=compact&bg_color=070b0f&title_color=00ff9d&text_color=c9d1d9&border_color=1f3a2e&hide_border=false" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <sub>// END OF TRANSMISSION — PLAYSECOND408-CELL</sub>
+</div>

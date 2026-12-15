@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06090d"/>
+      <stop offset="55%" stop-color="#0b1318"/>
+      <stop offset="100%" stop-color="#07100c"/>
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff9d" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00ff9d" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00ff9d" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="tacticalGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#152820" stroke-width="0.8"/>
+    </pattern>
+
+    <pattern id="microGrid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M 10 0 L 0 0 0 10" fill="none" stroke="#0d1b15" stroke-width="0.5"/>
+    </pattern>
+
+    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ff9d" stop-opacity="0.18"/>
+      <stop offset="70%" stop-color="#00ff9d" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#00ff9d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Base Background -->
+  <rect width="1200" height="320" fill="url(#bgGrad)" rx="8"/>
+  <rect width="1200" height="320" fill="url(#microGrid)" rx="8"/>
+  <rect width="1200" height="320" fill="url(#tacticalGrid)" rx="8"/>
+
+  <!-- Outer HUD Frame -->
+  <rect x="12" y="12" width="1176" height="296" fill="none" stroke="#1f3a2e" stroke-width="1.5" rx="4"/>
+
+  <!-- Corner Brackets -->
+  <path d="M 12 42 L 12 12 L 42 12" fill="none" stroke="#00ff9d" stroke-width="2.5"/>
+  <path d="M 1158 12 L 1188 12 L 1188 42" fill="none" stroke="#00ff9d" stroke-width="2.5"/>
+  <path d="M 12 278 L 12 308 L 42 308" fill="none" stroke="#00ff9d" stroke-width="2.5"/>
+  <path d="M 1158 308 L 1188 308 L 1188 278" fill="none" stroke="#00ff9d" stroke-width="2.5"/>
+
+  <!-- Top Telemetry Bar -->
+  <rect x="24" y="22" width="1152" height="26" fill="#0b1612" stroke="#1b3529" stroke-width="1"/>
+  <circle cx="40" cy="35" r="4" fill="#00ff9d">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="54" y="39" fill="#00ff9d" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="1.5">SYS.ONLINE // C2-NODE: ARCH-LINUX</text>
+  <text x="420" y="39" fill="#6b8f7a" font-family="monospace" font-size="11" letter-spacing="1">SECTOR: DEFENSE TECH &amp; SIMULATION</text>
+  <text x="920" y="39" fill="#ffb000" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="1.5">STATUS: ACTIVE_DEV [10+ YRS]</text>
+
+  <!-- Right Side Radar / Targeting Reticle -->
+  <g transform="translate(990, 175)">
+    <circle cx="0" cy="0" r="105" fill="url(#radarGlow)" stroke="#1b3c2d" stroke-width="1"/>
+    <circle cx="0" cy="0" r="75" fill="none" stroke="#1b3c2d" stroke-width="1" stroke-dasharray="4 4"/>
+    <circle cx="0" cy="0" r="45" fill="none" stroke="#24523d" stroke-width="1"/>
+    <circle cx="0" cy="0" r="15" fill="none" stroke="#00ff9d" stroke-width="1.2"/>
+    <line x1="-115" y1="0" x2="115" y2="0" stroke="#1b3c2d" stroke-width="1"/>
+    <line x1="0" y1="-115" x2="0" y2="115" stroke="#1b3c2d" stroke-width="1"/>
+
+    <!-- Rotating Radar Sweep -->
+    <g>
+      <path d="M 0 0 L 0 -105 A 105 105 0 0 1 74 -74 Z" fill="#00ff9d" fill-opacity="0.14"/>
+      <line x1="0" y1="0" x2="0" y2="-105" stroke="#00ff9d" stroke-width="1.8" stroke-opacity="0.8"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="5s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Target Blips -->
+    <circle cx="38" cy="-42" r="3" fill="#ffb000">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-55" cy="28" r="2.5" fill="#00ff9d">
+      <animate attributeName="opacity" values="1;0.2;1" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="-38" y="122" fill="#527966" font-family="monospace" font-size="10" letter-spacing="1.5">IONOCRAFT.SIM</text>
+  </g>
+
+  <!-- Main Callsign & Identity -->
+  <text x="48" y="95" fill="#ffb000" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="3">// OPERATOR_PROFILE :: CALLSIGN_MAB</text>
+  <text x="46" y="152" fill="#e6f1ec" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="2">MUJTABA AJAZ BHAT</text>
+  <rect x="48" y="166" width="540" height="2" fill="url(#scanGrad)"/>
+
+  <text x="48" y="198" fill="#00ff9d" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="1">SOFTWARE ENGINEERING UNDERGRAD  |  DEFENSE TECH  |  BIOTECH</text>
+  <text x="48" y="226" fill="#8ca398" font-family="monospace" font-size="13">Lords Institute of Engineering &amp; Technology  //  Aerial Systems, Ionocrafts &amp; Inverse Kinematics</text>
+
+  <!-- Bottom Spec Tags -->
+  <g transform="translate(48, 252)">
+    <rect x="0" y="0" width="130" height="28" fill="#0d1d16" stroke="#00ff9d" stroke-width="1" rx="2"/>
+    <text x="65" y="18" fill="#00ff9d" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle">PYTHON // C</text>
+
+    <rect x="142" y="0" width="160" height="28" fill="#0d1d16" stroke="#2a4d3c" stroke-width="1" rx="2"/>
+    <text x="222" y="18" fill="#c9d1d9" font-family="monospace" font-size="11" text-anchor="middle">ML &amp; SIMULATION</text>
+
+    <rect x="314" y="0" width="150" height="28" fill="#0d1d16" stroke="#2a4d3c" stroke-width="1" rx="2"/>
+    <text x="389" y="18" fill="#c9d1d9" font-family="monospace" font-size="11" text-anchor="middle">ARCH // PLASMA</text>
+
+    <rect x="476" y="0" width="165" height="28" fill="#17140b" stroke="#ffb000" stroke-width="1" rx="2"/>
+    <text x="558" y="18" fill="#ffb000" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle">LOW-LEVEL SYSTEMS</text>
+  </g>
+</svg>
